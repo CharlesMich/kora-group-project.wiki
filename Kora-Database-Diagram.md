@@ -1,0 +1,1 @@
+![DB Diagram](https://i.ibb.co/JdQZZf7/Kora-DB-Diagram.png)
