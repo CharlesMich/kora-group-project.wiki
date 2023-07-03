@@ -116,7 +116,7 @@
 ### Viewing Tags
 
 * As a logged in user, I want to be able to view a specific tag and its associated questions.
-  * When I'm on the `/tag/:id` page:
+  * When I'm on the `/tags/:id` page:
     * I can view the tag, as well as the associated questions, ordered by newest.
       * So that I can read and interact with the questions related to that tag.
 
